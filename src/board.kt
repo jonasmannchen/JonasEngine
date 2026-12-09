@@ -4,16 +4,16 @@ var posnum = 1
 var poslet = "e"
 fun board() {
     if (color == 1) {
-        for (row in 1..8)
 
-            {
-
-                    for (posnum in 1..8)
-                        print("$poslet$posnum")
+                for (posnum in 8 downTo 1) {
+                    for (poslet in 'a'..'h') {
+                        print("$poslet$posnum") }
                 println()
+                }
 
 
 
-            }
+
+
         }
     }
