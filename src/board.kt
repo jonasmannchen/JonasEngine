@@ -1,6 +1,19 @@
 //Simple board generation
-var pos = 1
+var color = 1
+var posnum = 1
+var poslet = "e"
 fun board() {
-    for(i in 1..8)
-    pos = pos+1
-    print(" e" + pos)}
+    if (color == 1) {
+        for (row in 1..8)
+
+            {
+
+                    for (posnum in 1..8)
+                        print("$poslet$posnum")
+                println()
+
+
+
+            }
+        }
+    }
