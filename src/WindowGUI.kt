@@ -11,12 +11,12 @@ var fieldcolor = java.awt.Color(255,65, 65)
 class ChessBoard : JPanel() {
     override fun paintComponent(g: Graphics) {
         super.paintComponent(g)
-        g.color = fieldcolor
-        g.fillRect(62, 62, 62, 62)
-            for (col in 0..7) {
-                for (row in 0 downTo 7) {
-                    if (row % col == 2) {
-                        fieldcolor = Color(230, 230, 230)
+
+        for (col in 0..7) {
+                for (row in 7 downTo 0) {
+                    if ((col + row) % 2 == 0) {
+                        g.color = fieldcolor
+                        g.fillRect(row * width / 8, col * height / 8, 62, 62)
                     }
                 }
         }
@@ -34,7 +34,7 @@ class ChessBoard : JPanel() {
 
 
             chessboard.isVisible = false
-            chessboard.setSize(500, 500)
+            chessboard.setSize(496, 530)
             startpanel.alignmentY = Component.CENTER_ALIGNMENT
             frame.defaultCloseOperation = JFrame.EXIT_ON_CLOSE
             startpanel = JPanel()
@@ -42,7 +42,7 @@ class ChessBoard : JPanel() {
             startpanel.add(pvpbutton)
             startpanel.add(botbutton)
             startpanel.setSize(300, 300)
-            frame.setSize(500, 500)
+            frame.setSize(496, 530)
             frame.isVisible = true
             frame.add(startpanel)
             pvpbutton.isEnabled = true
