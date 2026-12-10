@@ -1,4 +1,4 @@
-//Simple board generation
+//Simple board letter generation
 var color = 1
 var posnum = 1
 var poslet = "e"
