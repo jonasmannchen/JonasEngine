@@ -11,28 +11,30 @@ var color = 1
 var posnum = 1
 var poslet = "e"
 var testauslesung = 1
+
+fun initializeBoard() {
+    if (color == 1) {
+        for (i in 0..7) {
+            board[7][i] = whitebackrank[i]
+            board[6][i] = whitepawns[i]
+            board[1][i] = blackpawns[i]
+            board[0][i] = blackbackrank[i]
+        }
+
+
+    }
+}
+
+
 fun board() {
     if (color == 1) {
 
-                for (posnum in 8 downTo 1) {
-                    for (poslet in 1..8) {
-                        print("$posnum$poslet")
+
+            for(i in 0..7) {
+        println(board[i].contentToString())
                     }
                     println()
                 }
     }
-    initializeBoard()
-}
-
-fun initializeBoard() {
-    if (color == 1) {
-for (i in 0..7) {
-    board[7][i] = whitebackrank[i]
-    board[6][i] = whitepawns[i]
-    board[2][i] = blackpawns[i]
-    board[1][i] = blackbackrank[i]
-}
 
 
-    }
-}
