@@ -9,11 +9,6 @@ fun board() {
                     for (poslet in 'a'..'h') {
                         print("$poslet$posnum") }
                 println()
-                }
-
-
-
-
-
         }
     }
+}
