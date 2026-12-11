@@ -34,7 +34,7 @@ class ChessBoard : JPanel() {
 
 
             chessboard.isVisible = false
-            chessboard.setSize(496, 530)
+            chessboard.setSize(512, 512)
             startpanel.alignmentY = Component.CENTER_ALIGNMENT
             frame.defaultCloseOperation = JFrame.EXIT_ON_CLOSE
             startpanel = JPanel()
@@ -42,7 +42,7 @@ class ChessBoard : JPanel() {
             startpanel.add(pvpbutton)
             startpanel.add(botbutton)
             startpanel.setSize(300, 300)
-            frame.setSize(496, 530)
+            frame.setSize(512, 535)
             frame.isVisible = true
             frame.add(startpanel)
             pvpbutton.isEnabled = true
